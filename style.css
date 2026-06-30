@@ -1,0 +1,266 @@
+/* /* * {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #0f1111;
+    color: #00F7FF;
+    text-align: center;
+    text-transform: none;
+    
+}
+
+header {
+    h1 {
+        font-weight: 700;
+    }
+
+    color:whitesmoke;
+
+    p {
+        text-decoration: underline;
+    }
+    margin-bottom: 50px;
+}
+
+.password-box {
+    #password {
+        border-style: groove;
+        border-width: 2px;
+        border-color: rgb(198, 127, 13);
+    }
+    #copy{
+        background-color: cyan;
+        font-size: 15px;
+        border-radius: 5px;
+        height: 25px;
+        width: 50px;
+        text-align: center;
+    }
+    padding:1px 2px 3px 4px;
+    margin-bottom: 25px;
+} */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background:#05070D;
+    color:#F8FAFC;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:25px;
+}
+
+/* Card */
+
+.container{
+    width:100%;
+    max-width:560px;
+
+    background:#0E1117;
+
+    border:1px solid #1E293B;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:
+        0 0 25px rgba(59,130,246,.08),
+        0 15px 40px rgba(0,0,0,.55);
+}
+
+/* Header */
+
+header{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+header h1{
+    color:#F8FAFC;
+    font-size:2.4rem;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+header p{
+    margin-top:12px;
+    color:#94A3B8;
+    line-height:1.6;
+}
+
+/* Section Headings */
+
+h4{
+    color:#CBD5E1;
+    margin-bottom:12px;
+    font-size:15px;
+    letter-spacing:1px;
+}
+
+/* Password */
+
+.password-box{
+    margin-bottom:28px;
+}
+
+.password-display{
+    display:flex;
+    gap:12px;
+}
+
+#password{
+
+    flex:1;
+
+    background:#090B10;
+
+    color:#38BDF8;
+
+    border:1px solid #334155;
+
+    border-radius:12px;
+
+    padding:15px;
+
+    font-size:18px;
+
+    outline:none;
+}
+
+#password:focus{
+
+    border-color:#3B82F6;
+
+    box-shadow:0 0 12px rgba(59,130,246,.20);
+}
+
+/* Copy Button */
+
+#copy{
+
+    background:#111827;
+
+    color:#F8FAFC;
+
+    border:1px solid #334155;
+
+    padding:15px 18px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+#copy:hover{
+
+    background:#3B82F6;
+
+    border-color:#3B82F6;
+
+    color:white;
+}
+
+/* Slider */
+
+.length-section{
+
+    margin-bottom:28px;
+}
+
+.slider-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+}
+
+#length{
+
+    flex:1;
+
+    accent-color:#3B82F6;
+}
+
+#lengthValue{
+
+    color:#38BDF8;
+
+    font-size:20px;
+
+    font-weight:600;
+
+    min-width:35px;
+}
+
+/* Options */
+
+.options-section{
+
+    margin-bottom:30px;
+}
+
+.option{
+
+    margin-bottom:16px;
+
+    color:#E2E8F0;
+}
+
+.option input{
+
+    accent-color:#3B82F6;
+
+    margin-right:10px;
+}
+
+/* Button */
+
+#generate{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#2563EB;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+#generate:hover{
+
+    background:#1D4ED8;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 0 20px rgba(59,130,246,.25);
+}

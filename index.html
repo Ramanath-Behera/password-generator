@@ -1,0 +1,201 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+        
+            <h1>Password Generator</h1>
+            <p>Generate a strong, random password that keeps your accounts safe and secure</p>
+            
+        </header>
+
+        <main>
+            <div class="password-box">
+                <h4>Generated Password</h4>
+                <input type="text" id="password" readonly>
+                <button id="copy">Copy </button>
+            </div>
+
+
+            <section class="length-section">
+                <h4>Password Length</h4>
+                <input type="range" id="length" min="8" max="128" value="12">
+                <span id="lengthValue">12</span>
+
+            </section>
+
+
+
+            <section class="options-section">
+                <h4>Include Characters</h4>
+                <div class="option">
+                    <label for="uppercase">
+                        <input type="checkbox" id="uppercase" checked>
+                        Uppercase Letters(A-Z)
+                    </label>
+                </div>
+                <div class="option">
+                    <label for="lowercase">
+                        <input type="checkbox" id="lowercase" checked>
+                        Lowercase Letters(a-z)
+                    </label>
+                </div>
+
+                <div class="option">
+                    <label for="numbers">
+                        <input type="checkbox" id="numbers" checked>
+                        Numbers(0-9)
+                    </label>
+                </div>
+
+                <div class="option">
+                    <label for="symbols">
+                        <input type="checkbox" id="symbols" checked>
+                        Special Characters(!@#$%^&* etc.)
+                    </label>
+                </div>
+            </section>
+
+            <div class="submission">
+                <button id="generate">
+                    Generate Password
+                </button>
+            </div>
+
+        </main>
+
+    </div>
+</body>
+
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Password Generator</h1>
+            <p>
+                Generate a strong, random password that keeps your accounts safe and secure.
+            </p>
+        </header>
+
+        <main>
+
+            <!-- Password Display -->
+            <section class="password-box">
+
+                <h4>Generated Password</h4>
+
+                <div class="password-display">
+                    <input type="text" id="password" readonly>
+                    <button id="copy">Copy</button>
+                </div>
+
+            </section>
+
+
+            <!-- Password Length -->
+            <section class="length-section">
+
+                <h4>Password Length</h4>
+
+                <div class="slider-box">
+
+                    <input
+                        type="range"
+                        id="length"
+                        min="4"
+                        max="16"
+                        value="12">
+
+                    <span id="lengthValue">12</span>
+
+                </div>
+
+            </section>
+
+
+            <!-- Character Options -->
+            <section class="options-section">
+
+                <h4>Include Characters</h4>
+
+                <div class="option">
+                    <label for="uppercase">
+                        <input
+                            type="checkbox"
+                            id="uppercase"
+                            checked>
+                        Uppercase Letters (A-Z)
+                    </label>
+                </div>
+
+                <div class="option">
+                    <label for="lowercase">
+                        <input
+                            type="checkbox"
+                            id="lowercase"
+                            checked>
+                        Lowercase Letters (a-z)
+                    </label>
+                </div>
+
+                <div class="option">
+                    <label for="numbers">
+                        <input
+                            type="checkbox"
+                            id="numbers"
+                            checked>
+                        Numbers (0-9)
+                    </label>
+                </div>
+
+                <div class="option">
+                    <label for="symbols">
+                        <input
+                            type="checkbox"
+                            id="symbols"
+                            checked>
+                        Symbols (!@#$%^&*)
+                    </label>
+                </div>
+
+            </section>
+
+
+            <!-- Generate Button -->
+            <div class="submission">
+                <button id="generate">
+                    Generate Password
+                </button>
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
